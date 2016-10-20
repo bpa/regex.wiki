@@ -1,46 +1,17 @@
 # Regular Expressions: Looking behind the curtain
 
-## Excersizes by topic
+## Topics
 
-### Boundaries
-
-### Groups
-
-[Capturing](capture)
-
-[Non-Capturing](non_capture)
-
-### Greedy vs not
-
-[Extracting text](greedy)
-
-### Stop backtracking with Possessive
-
-[Double quoted string](possessive)
-
-### Posix Classes
-
-[Posix Classes](classes)
-
-### Changing options mid expression
-
-### Backreferences
-
-[Double letters](letters)
-
-[Double words](double_words)
-
-[Near words](near_words)
-
-### Lookaround
-
-[Password Validator](passwords)
-
-[Simon didn't say](simon)
-
-### Recursive expressions
-
-[Balanced Parenthesis](parenthesis)
+* Basic Matching
+* Quantifiers
+* Boundaries
+* Groups
+* Character Classes
+* Options
+* Backtracking
+* Backreferences
+* Lookaround
+* Recursive expressions
 
 ## Useful sites for regular expressions
 
@@ -55,4 +26,3 @@
 [Large Printable Hex Regular Expression Crossword](http://www.i-programmer.info/images/stories/News/2014/Dec/B/grid.pdf)
 
 [Regular Expression Crosswords](https://regexcrossword.com/)
-
