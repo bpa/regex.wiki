@@ -1,17 +1,14 @@
 # Regular Expressions: Looking behind the curtain
 
-## Topics
+## Format
 
-* [Basic Matching](../basic_matching)
-* [Quantifiers](../quantifiers)
-* [Boundaries](../boundaries)
-* [Groups](../grouping)
-* [Character Classes](../classes)
-* [Options](../options)
-* [Backtracking](../backtracking)
-* [Backreferences](../backreferences)
-* [Lookaround](../lookaround)
-* [Recursive expressions](../recursion)
+This is a hands on tour of regular expression syntax and usage.  It is intended to build skills the only way that really works, by doing.
+
+We will be going though the topics listed in order.  If you want to skip ahead, that's fine as long as you keep your questions relevant to the current topic being discussed.
+
+I encourage questions to myself or your neighbors.  
+
+If you complete the examples in a topic before others around you, feel free to offer help.  Please *do not* do the exercise for someone else
 
 ## Useful sites for regular expressions
 
