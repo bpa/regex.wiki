@@ -1,5 +1,5 @@
 # Topics
-* [Intro to course](../Home)
+* [Intro to course](wiki/Home)
 * [Basic Matching](../basic_matching)
 * [Quantifiers](../quantifiers)
 * [Boundaries](../boundaries)
