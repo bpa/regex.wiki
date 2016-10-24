@@ -1,9 +1,13 @@
 # Basic Matching
 
-This is mostly to get you familiar with the ui of the website, we'll get on to the good stuff really soon, don't worry.
-
-Given this text from wikipedia, please find 'regular' [(regex101 with text already inserted)](https://regex101.com/r/Jv3taP/2) 
+This is mostly to get you familiar with the ui of the website, we'll get on to the good stuff really soon, don't worry. 
 [delete]: # (https://regex101.com/delete/V63qKvpznAtXU62q82pM3VBg)
+
+Given this text from wikipedia [(regex101 with text already inserted)](https://regex101.com/r/Jv3taP/2), please:
+* Find 'regular'
+* Find 'regular' or 'regex' using the alternation operator '|'
+ * To find 'cat' or 'dog', the expression would be /cat|dog/
+* Try [Debuggex site](https://www.debuggex.com/r/TcTH_NTz2hcNvKFi) for a graphical representation of your expression
 
 > In theoretical computer science and formal language theory, a regular expression (sometimes called a rational expression)[1][2] is a sequence of characters that define a search pattern, mainly for use in pattern matching with strings, or string matching, i.e. "find and replace"-like operations. The concept arose in the 1950s, when the American mathematician Stephen Kleene formalized the description of a regular language, and came into common use with the Unix text processing utilities ed, an editor, and grep, a filter.
 
