@@ -3,6 +3,24 @@
 This is mostly to get you familiar with the ui of the website, we'll get on to the good stuff really soon, don't worry. 
 [delete]: # (https://regex101.com/delete/V63qKvpznAtXU62q82pM3VBg)
 
+## Quick basic reference
+
+|Thing|Meaning|
+|---|---|
+|.|Match any character (except newline)|
+|\|Escape something (`\.` will match an actual period instead of its normal meaning)|
+|\t|tab                   (HT, TAB)|
+|\n|newline               (LF, NL)|
+|\r|return                (CR)|
+|\f|form feed             (FF)|
+|\a|alarm (bell)          (BEL)|
+|\e|escape (think troff)  (ESC)|
+|\cK|control char          (example: VT)|
+|\x{}, \x00|character whose ordinal is the given hexadecimal number|
+|\N{name}|named Unicode character or character sequence|
+|\N{U+263D}|Unicode character     (example: FIRST QUARTER MOON)|
+|\o{}, \000|character whose ordinal is the given octal number|
+
 Given this text from wikipedia [(regex101 with text already inserted)](https://regex101.com/r/Jv3taP/2), please:
 * Find 'regular'
 * Find 'regular' or 'regex' using the alternation operator '|'
