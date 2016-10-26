@@ -31,3 +31,5 @@ I encourage you to use one of the regular expression sites listed below to do th
 I used the [Wikipedia page](https://en.wikipedia.org/wiki/Regular_expression) for most of the text.
 
 Many of the explanations for concepts came from [the perlre documentation](http://perldoc.perl.org/perlre.html)
+
+Some examples were taken from [Regular-Expressions.info](http://www.regular-expressions.info)
