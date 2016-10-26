@@ -12,7 +12,7 @@
 # Exercises
 
 * Match a floating point number (with some extra restrictions)
- * Can start with a + or -
+ * Can start with a -
  * Has 0 or more digits (`0|1|2|3|4|5|6|7|8|9` can be replace with `\d`)
  * An optional . (Make sure you escape `\.` it, or it will match one of your digits by mistake)
  * More digits.  You probably want to force at least one here in case no period ever shows.
@@ -20,17 +20,21 @@
 * Match whole numbers where 1000 <= n < 10,000
 * Match whole numbers where 1000 <= n < 1,000,000
 
-# Text
+# Text 
+[Regex101](https://regex101.com/r/ERTOxQ/1) | [Debuggex](
+https://www.debuggex.com/r/8ISFTZM-JHMarDJj)
 
-> 12
-> 843720
-> 3813
-> 1.234
-> +4.5
-> -4
-> -.5
-> +0
-> 38.
-> 82983271993
-> NaN
-> -4.4827e-2
+[delete]: # (https://regex101.com/delete/B7qsp6IL0S3Kp2PQvwwtCceX)
+
+> 12<br>
+843720<br>
+3813<br>
+1.234<br>
+-4.5<br>
+-4<br>
+-.5<br>
+-0<br>
+38.<br>
+82983271993<br>
+NaN<br>
+-4.4827e-2
