@@ -12,13 +12,15 @@ Change the behavior of an expression globally or for parts of the expression.  N
 
 ## Inside an expression
 
-### Extended syntax of non-capturing groups
+### Is that a group?
 
-Changing follows the syntax (? add - substract : )
+Options can be applied to grouping.  As a side effect, this negates capturing.  Often you will see the syntax used soley for the non-capturing side effect.  In fact it is so useful that many people refer to it as non-capturing groups, use it all the time, and don't realize that options can be changed.
+
+Group options follow the syntax: (? add - substract : )
 
 |Syntax|Meaning|
 |---|---|
-|(?:...)|Normal non capturing group|
+|(?:...)|No changes, just a logical group with no capturing|
 |(?-g:...)|Turn off the g flag|
 |(?x:...)|Turn on the x flag|
 |(?i-s:...)|Turn on the i flag and turn off the s|
@@ -52,6 +54,9 @@ Don't use the :expr part of (?:expr)
 
 # Exercises
 
-* Choose one of the previous exercise texts and experiment.
- * Cut & paste some of these examples and modify them.
- * Write some of your own
+[Regex101](https://regex101.com/r/InPkCp/1) | [Debuggex]()
+
+[delete]: # (https://regex101.com/delete/oQwpMfzyRamPyeY909fhNZFU)
+
+* Capture the first part of the word that ends with any number of `ed`.  Watched would capture watch, impeded would capture imp, weeded would capture we.
+* 
