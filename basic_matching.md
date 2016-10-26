@@ -8,7 +8,8 @@ This is mostly to get you familiar with the ui of the website, we'll get on to t
 |Thing|Meaning|
 |---|---|
 |.|Match any character (except newline)|
-|\|Escape something (`\.` will match an actual period instead of its normal meaning)|
+|\||Alternation, like or.  `a|b` will match `a` or `b`.  `cat|dog` will match `cat` or `dog`|
+|\\|Escape something (`\.` will match an actual period instead of its normal meaning)|
 |\t|tab                   (HT, TAB)|
 |\n|newline               (LF, NL)|
 |\r|return                (CR)|
