@@ -25,3 +25,9 @@ I encourage you to use one of the regular expression sites listed below to do th
 [Large Printable Hex Regular Expression Crossword](http://www.i-programmer.info/images/stories/News/2014/Dec/B/grid.pdf)
 
 [Regular Expression Crosswords](https://regexcrossword.com/)
+
+# Attribution
+
+I used the [Wikipedia page](https://en.wikipedia.org/wiki/Regular_expression) for most of the text.
+
+Many of the explanations for concepts came from [the perlre documentation](http://perldoc.perl.org/perlre.html)
