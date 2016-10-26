@@ -5,6 +5,7 @@
 * [Quantifiers](/bpa/regex/wiki/quantifiers)
 * [Boundaries](/bpa/regex/wiki/boundaries)
 * [Groups and backreferences](/bpa/regex/wiki/groups_and_references)
+* [Non-Capturing Groups](/bpa/regex/wiki/non_capturing)
 * [Options](/bpa/regex/wiki/options)
 * [Backtracking](/bpa/regex/wiki/backtracking)
 * [Lookaround](/bpa/regex/wiki/lookaround)
