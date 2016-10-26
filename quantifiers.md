@@ -9,10 +9,13 @@
 |{n,}|Match at least n times|
 |{n,m}|Match at least n but not more than m times|
 
+# Greed
+
+The `*` and `+` are considered greedy because they match all they can before allowing the next part of the pattern to attempt matching.  You can add a `?` to turn off this behavior and match as little as possible. Ex: `/\w+?/` or `/\w*?/`
+
 # Exercises
 
-[Regex101](https://regex101.com/r/ERTOxQ/1) | [Debuggex](
-https://www.debuggex.com/r/8ISFTZM-JHMarDJj)
+[Regex101](https://regex101.com/r/ERTOxQ/3) | [Debuggex](https://www.debuggex.com/r/gsRYQ75jGEho3ony)
 
 [delete]: # (https://regex101.com/delete/B7qsp6IL0S3Kp2PQvwwtCceX)
 
@@ -24,6 +27,7 @@ https://www.debuggex.com/r/8ISFTZM-JHMarDJj)
 * Match whole numbers >= 1000
 * Match whole numbers where 1000 <= n < 10,000
 * Match whole numbers where 1000 <= n < 1,000,000
+* Find the number substrings that start and end with 8.  Ex: 885832834848 would find 88, 8328, 848, but not the whole string
 
 # Exercise Text 
 
@@ -38,4 +42,6 @@ https://www.debuggex.com/r/8ISFTZM-JHMarDJj)
 38.<br>
 82983271993<br>
 NaN<br>
--4.4827e-2
+-4.4827e-2<br>
+8437284773984342448937247292837493729347882738<br>
+885832834848
