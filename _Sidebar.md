@@ -6,6 +6,6 @@
 * [Boundaries](/bpa/regex/wiki/boundaries)
 * [Groups and backreferences](/bpa/regex/wiki/groups_and_references)
 * [Options and Groups](/bpa/regex/wiki/options)
-* [Backtracking](/bpa/regex/wiki/backtracking)
 * [Lookaround](/bpa/regex/wiki/lookaround)
 * [Recursive expressions](/bpa/regex/wiki/recursion)
+* [Backtracking](/bpa/regex/wiki/backtracking)
