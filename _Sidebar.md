@@ -1,10 +1,10 @@
 # Topics
 * [Intro to course](/bpa/regex/wiki/Home)
 * [Basic Matching](/bpa/regex/wiki/basic_matching)
+* [Character Classes](/bpa/regex/wiki/classes)
 * [Quantifiers](/bpa/regex/wiki/quantifiers)
 * [Boundaries](/bpa/regex/wiki/boundaries)
 * [Groups and backreferences](/bpa/regex/wiki/groups_and_references)
-* [Character Classes](/bpa/regex/wiki/classes)
 * [Options](/bpa/regex/wiki/options)
 * [Backtracking](/bpa/regex/wiki/backtracking)
 * [Lookaround](/bpa/regex/wiki/lookaround)
