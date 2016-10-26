@@ -11,6 +11,11 @@
 
 # Exercises
 
+[Regex101](https://regex101.com/r/ERTOxQ/1) | [Debuggex](
+https://www.debuggex.com/r/8ISFTZM-JHMarDJj)
+
+[delete]: # (https://regex101.com/delete/B7qsp6IL0S3Kp2PQvwwtCceX)
+
 * Match a floating point number (with some extra restrictions)
  * Can start with a -
  * Has 0 or more digits (`0|1|2|3|4|5|6|7|8|9` can be replace with `\d`)
@@ -20,11 +25,7 @@
 * Match whole numbers where 1000 <= n < 10,000
 * Match whole numbers where 1000 <= n < 1,000,000
 
-# Text 
-[Regex101](https://regex101.com/r/ERTOxQ/1) | [Debuggex](
-https://www.debuggex.com/r/8ISFTZM-JHMarDJj)
-
-[delete]: # (https://regex101.com/delete/B7qsp6IL0S3Kp2PQvwwtCceX)
+# Exercise Text 
 
 > 12<br>
 843720<br>
