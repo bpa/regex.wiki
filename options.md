@@ -52,4 +52,6 @@ Don't use the :expr part of (?:expr)
 
 # Exercises
 
-* Choose one of the previous exercise texts and experiment.  I encourage you to turn on /x globally
+* Choose one of the previous exercise texts and experiment.
+ * Cut & paste some of these examples and modify them.
+ * Write some of your own
