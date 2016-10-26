@@ -39,7 +39,11 @@ A special escape sequence can be used to refer to a predefined class of characte
 
 ## Posix
 
-Posix classes go *inside* a normal alterna
+Posix classes go *inside* a normal alternation.  Some languages may have an alterate syntax.
+
+* `/[[:word:]]/` will match a normal letter with standard syntax
+* `\p{Word}` is the alternate syntax
+
 Copied from [Cheat sheet for character classes](http://www.petefreitag.com/cheatsheets/regex/character-classes/)
 
 |Class|Meaning|
@@ -58,3 +62,14 @@ Copied from [Cheat sheet for character classes](http://www.petefreitag.com/cheat
 |[:word:]|Continuous string of alphanumeric characters and underscores.|
 |[:ascii:]|ASCII characters, in the range: 0-127|
 |[:cntrl:]|Any character not part of the character classes: [:upper:], [:lower:], [:alpha:], [:digit:],[:punct:], [:graph:], [:print:], [:xdigit:]|
+
+# Exercises
+
+[Regex101](https://regex101.com/r/1q3faH/1) | [Debuggex](https://www.debuggex.com/r/mTra7UJyPFfTmy6H)
+
+[delete]: # (https://regex101.com/delete/yOOND6zlBloKBuxO2EbnUdrZ)
+
+* Find three letter acronyms (Three upper case letters in a row).  Ex: ACE, NPE, HCF, etc.
+* Find four letter words
+* Find the letters in your name
+* Find the letters that are not in your name
