@@ -10,7 +10,7 @@
 
 # Exercises
 
-[Regex101](https://regex101.com/r/winujn/1) | [Debuggex](https://www.debuggex.com/r/51pX8KsLAyE1IFVR)
+[Regex101](https://regex101.com/r/winujn/1) | [Debuggex](https://www.debuggex.com/r/TTXJDfcF-82nwUFh)
 * Find the word `match` that is not preceded by `pattern `
 * Find the word `regular` that is not follwed by `expression`
 
