@@ -26,7 +26,7 @@ Given the from wikipedia [(regex101 with text already inserted)](https://regex10
 * Find 'regular'
 * Find 'regular' or 'regex' using the alternation operator '|'
  * To find 'cat' or 'dog', the expression would be `/cat|dog/`
-* Try [Debuggex site](https://www.debuggex.com/r/TcTH_NTz2hcNvKFi) for a graphical representation of your expression
+* Try [Debuggex site](https://www.debuggex.com/r/EFJ6hmjEF4B78PcA) for a graphical representation of your expression
 
 # Exercise text
 
