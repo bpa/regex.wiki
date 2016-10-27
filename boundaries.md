@@ -14,7 +14,7 @@
 
 # Exercises
 
-[Regex101](https://regex101.com/r/winujn/1) | [Debuggex](https://www.debuggex.com/r/51pX8KsLAyE1IFVR)
+[Regex101](https://regex101.com/r/winujn/1) | [Debuggex](https://www.debuggex.com/r/kCRObbCCIpUoCQuz)
 [delete]: # (https://regex101.com/delete/mya59t1pxQRYvdtUThc2U5kM)
 * Without using `\w+`:
  * Find the word `use`.  `Used` and `uses` should *not* match.
